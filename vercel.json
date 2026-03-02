@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/roblox/(.*)", "destination": "/api/roblox.js" }
+  ]
+}
